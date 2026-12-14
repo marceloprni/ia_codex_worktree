@@ -1,0 +1,7 @@
+interface:
+  display_name: "React SEO"
+  short_description: "Audita e implementa SEO técnico em React"
+  default_prompt: "Use $react-seo para auditar este projeto React e implementar melhorias de SEO compatíveis com a versão instalada."
+
+policy:
+  allow_implicit_invocation: false
