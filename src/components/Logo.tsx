@@ -2,13 +2,14 @@ import { Leaf } from 'lucide-react'
 
 interface LogoProps {
   light?: boolean
+  href?: string
 }
 
-export function Logo({ light = false }: LogoProps) {
+export function Logo({ light = false, href = '#inicio' }: LogoProps) {
   return (
     <a
       className={`logo ${light ? 'logo--light' : ''}`}
-      href="#inicio"
+      href={href}
       aria-label="Mari Nutricionista — voltar ao início"
     >
       <span className="logo__mark" aria-hidden="true">

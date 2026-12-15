@@ -60,6 +60,7 @@ export function Header() {
         </nav>
 
         <div className="site-header__actions">
+          <a className="site-header__login" href="/login">Entrar</a>
           <Button
             className="site-header__cta"
             href={buildWhatsAppUrl()}
@@ -117,6 +118,7 @@ export function Header() {
                     {item.label}
                   </a>
                 ))}
+                <a href="/login" onClick={() => setIsOpen(false)}>Entrar</a>
                 <Button
                   href={buildWhatsAppUrl()}
                   target="_blank"

@@ -12,8 +12,15 @@ import { ProblemSection } from './sections/ProblemSection'
 import { ProcessSection } from './sections/ProcessSection'
 import { SpecialtiesSection } from './sections/SpecialtiesSection'
 import { TestimonialsSection } from './sections/TestimonialsSection'
+import { AuthPage } from './pages/AuthPage'
 
 export default function App() {
+  const pathname = typeof window !== 'undefined' ? window.location.pathname : '/'
+
+  if (pathname === '/login' || pathname === '/cadastro') {
+    return <AuthPage />
+  }
+
   return (
     <>
       <Seo />
